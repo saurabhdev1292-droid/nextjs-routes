@@ -1,0 +1,14 @@
+export default function AccountLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <section style={{ border: "2px solid #3b82f6", padding: 16, borderRadius: 8 }}>
+      <small style={{ display: "block", marginBottom: 8, opacity: 0.7 }}>
+        ← wrapped by the account layout — only account pages get this box
+      </small>
+      {children}
+    </section>
+  );
+}
