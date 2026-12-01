@@ -20,6 +20,9 @@ export default function DashboardMain() {
         <li>
           <a href="/dashboard/protected">→ /dashboard/protected (gates itself, redirects when not authed)</a>
         </li>
+        <li>
+          <a href="/intercept-demo">→ /intercept-demo (intercepting routes — links open in a modal)</a>
+        </li>
       </ul>
     </main>
   );
