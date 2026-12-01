@@ -3,11 +3,24 @@ export default function DashboardMain() {
     <main>
       <h1>Dashboard (main slot)</h1>
       <p>
-        This page renders in the default slot. The <code>@left</code> and
-        <code> @right</code> pages render <b>at the same time</b> in their
-        own slots — all three share this one layout.
+        This page renders in the default slot. The <code>@left</code> and{" "}
+        <code>@right</code> pages render <b>at the same time</b> in their own
+        slots — all three share this one layout.
       </p>
-      <a href="/dashboard/orders">→ switch LEFT to an orders list</a>
+      <ul>
+        <li>
+          <a href="/dashboard/orders">→ /dashboard/orders (switch LEFT to an orders list)</a>
+        </li>
+        <li>
+          <a href="/dashboard/inventory">→ /dashboard/inventory (slots fall back to default.tsx)</a>
+        </li>
+        <li>
+          <a href="/dashboard/login">→ /dashboard/login (conditional render on a cookie)</a>
+        </li>
+        <li>
+          <a href="/dashboard/protected">→ /dashboard/protected (gates itself, redirects when not authed)</a>
+        </li>
+      </ul>
     </main>
   );
 }
