@@ -23,6 +23,9 @@ export default function DashboardMain() {
         <li>
           <a href="/intercept-demo">→ /intercept-demo (intercepting routes — links open in a modal)</a>
         </li>
+        <li>
+          <a href="/scope-demo">→ /scope-demo (dot-scoped interceptor: (.) same level)</a>
+        </li>
       </ul>
     </main>
   );
